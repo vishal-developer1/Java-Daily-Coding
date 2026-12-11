@@ -40,8 +40,8 @@ This repository contains my daily Java programming practice, coding problems, an
 | Java Basics | completed |
 | Conditional Statements | completed |
 | Loops & Patterns | completed |
-| Arrays | ⏳ Upcoming |
-| Strings | ⏳ Upcoming |
+| Arrays |  completed |
+| Strings | completed |
 
 *Progress will be updated as I complete each day's coding practice.*
 
